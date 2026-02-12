@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KromaAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="kroma-card">
+        <h1>KROMA<span>AI</span></h1>
+        <div class="input-area">
+            <img id="pasted-preview" style="display:none; width: 100px; border-radius: 8px;">
+            <textarea id="user-input" placeholder="Paste image or type prompt..."></textarea>
+        </div>
+        <div class="btns">
+            <button onclick="runAI('chat')">Analyze</button>
+            <button onclick="runAI('generate')" style="background: linear-gradient(to right, #a100ff, #21d4fd);">Generate</button>
+        </div>
+        <div id="output-container">
+            <div id="status" style="color: #21d4fd; font-weight: bold; margin: 10px 0;"></div>
+            <div id="output-text"></div>
+            <div id="output-image"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
